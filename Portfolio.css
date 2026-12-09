@@ -1,0 +1,35 @@
+body{
+    background-color: #F3F0EA;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #507E50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    
+}
+h1{
+    margin: 0%;
+    color: white;
+}
+.knoppen{
+    display: flex;
+    gap: 20px;
+}
+button{
+    background-color: #F0B848;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
