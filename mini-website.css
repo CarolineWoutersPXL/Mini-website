@@ -16,11 +16,9 @@ header{
 h1{
     margin: 0%;
     color: white;
+    text-align: center;
 }
-.knoppen{
-    display: flex;
-    gap: 20px;
-}
+
 button{
     background-color: #F0B848;
     border: none;
@@ -58,3 +56,39 @@ a {
 }
 
 
+.over-mij{
+    text-align: center;
+    margin-top: 80px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.kaarten{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.kaart{
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.cijfers h3{
+    color: #507E50;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+.kaarten{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 60px;
+    margin-bottom: 80px; 
+}
