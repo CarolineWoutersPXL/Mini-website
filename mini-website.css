@@ -92,3 +92,45 @@ a {
     margin-top: 60px;
     margin-bottom: 80px; 
 }
+
+/* GSM */
+@media (max-width: 768px) {
+
+    .visitekaart{
+        width: 90%;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 40px;
+    }
+
+    .hero p{
+        font-size: 16px;
+    }
+
+    .projecten{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-kaart{
+        width: 90%;
+    }
+
+    button{
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    .terug{
+        top: 15px;
+        left: 15px;
+        padding: 8px 15px;
+    }
+}
